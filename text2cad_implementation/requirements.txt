@@ -1,0 +1,33 @@
+# Core Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+
+# Deep Learning & NLP
+transformers>=4.30.0
+nltk>=3.8.0
+accelerate>=0.20.0
+
+# CAD and 3D Processing
+trimesh>=4.0.0
+plyfile>=0.9
+pyvista>=0.40.0
+open3d>=0.17.0
+
+# Web Interface
+gradio>=4.0.0
+
+# Utilities
+tqdm>=4.65.0
+prettytable>=3.7.0
+loguru>=0.7.0
+rich>=13.0.0
+python-dotenv>=1.0.0
+
+# Data Processing
+pandas>=2.0.0
+pillow>=10.0.0
+
+# Optional: For full Text2CAD implementation
+# pythonocc-core==7.7.2  # Requires conda
+# CythonGSL  # Requires GSL library
